@@ -38,8 +38,6 @@ Also turn on the built-in Click URL, Click Text, Page Path and Page URL variable
 | `Click - Phone` | Just Links | Click URL starts with `tel:` |
 | `Click - Email` | Just Links | Click URL starts with `mailto:` |
 
-In the regex, type a plain `|`. The backslash above is only there so the table displays correctly.
-
 **No developer access?** Use a thank-you page or an Element Visibility trigger on the success message. Avoid the built-in Form Submission trigger on AJAX forms, because it can miss submissions or count failed ones.
 
 ## Tags
